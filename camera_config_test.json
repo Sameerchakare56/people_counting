@@ -1,0 +1,157 @@
+{
+    "cameras": [
+        {
+            "cam_id": "B1_ESC-floor1",
+            "src": "rtsp://admin:tdbtech4189@192.168.1.250/554",
+            "cam_type": "entry_exit",
+
+
+            "line_position": {
+                "p1": [
+                    336,
+                    79
+                ],
+                "p2": [
+                    481,
+                    101
+                ],
+                "buffer": 10,
+                "lines": [
+                    {
+                        "type": "entry",
+                        "direction": "backward",
+                        "p1": [
+                            35,
+                            257
+                        ],
+                        "p2": [
+                            309,
+                            180
+                        ],
+                        "buffer": 10
+                    },
+                    {
+                        "type": "exit",
+                        "direction": "backward",
+                        "p1": [
+                            164,
+                            68
+                        ],
+                        "p2": [
+                            227,
+                            82
+                        ],
+                        "buffer": 10
+                    },
+                    {
+                        "type": "exit",
+                        "direction": "forward",
+                        "p1": [
+                            70,
+                            280
+                        ],
+                        "p2": [
+                            301,
+                            223
+                        ],
+                        "buffer": 10
+                    }
+                ]
+            },
+            "visualize": true
+        },
+        {
+            "cam_id": "VHGF_Entry_Exit-floor1",
+            "src": "rtsp://admin:tdbtech4189@192.168.1.250/554",
+            "cam_type": "entry_exit",
+            "line_position": {
+                "p1": [
+                    336,
+                    79
+                ],
+                "p2": [
+                    481,
+                    101
+                ],
+                "buffer": 10,
+                "lines": [
+                    {
+                        "type": "entry",
+                        "direction": "backward",
+                        "p1": [
+                            198,
+                            200
+                        ],
+                        "p2": [
+                            380,
+                            141
+                        ],
+                        "buffer": 10
+                    },
+                    {
+                        "type": "exit",
+                        "direction": "forward",
+                        "p1": [
+                            224,
+                            250
+                        ],
+                        "p2": [
+                            432,
+                            189
+                        ],
+                        "buffer": 10
+                    }
+                ]
+            },
+            "visualize": true
+        },
+
+        {
+            "cam_id": "TMGF_Entry_Exit-floor1",
+            "src": "rtsp://admin:tdbtech4189@192.168.1.250/554",
+            "cam_type": "entry_exit",
+            "line_position": {
+                "p1": [
+                    336,
+                    79
+                ],
+                "p2": [
+                    481,
+                    101
+                ],
+                "buffer": 10,
+                "lines": [
+                    {
+                        "type": "entry",
+                        "direction": "forward",
+                        "p1": [
+                            2,
+                            150
+                        ],
+                        "p2": [
+                            581,
+                            225
+                        ],
+                        "buffer": 10
+                    },
+                    {
+                        "type": "exit",
+                        "direction": "backward",
+                        "p1": [
+                            217,
+                            167
+                        ],
+                        "p2": [
+                            546,
+                            160
+                        ],
+                        "buffer": 10
+                    }
+                ]
+            },
+            "visualize": true
+        }
+    ]}
+
+
+
